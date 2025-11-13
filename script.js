@@ -1,5 +1,15 @@
 
-let fullname = prompt("Nhập tên của bạn:");
+let fullname;
+
+while (!fullname) {
+    fullname = prompt("Nhập tên của bạn:");
+    if (fullname === null) { 
+        alert("Bạn cần nhập tên để tiếp tục!");
+    } else if (fullname === "") { 
+        alert("Tên không được để trống!");
+        fullname = null; 
+    }
+}
 let now = new Date();
 let hours = now.getHours();
 let greeting;
